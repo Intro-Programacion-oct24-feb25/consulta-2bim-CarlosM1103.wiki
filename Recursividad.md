@@ -1,5 +1,5 @@
 ## ¿Qué es la recursividad?
-ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ ![image](https://github.com/user-attachments/assets/1f920047-425d-44dc-b108-bc4196836740)ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ![image](https://github.com/user-attachments/assets/3684b046-9914-48d0-8787-fff01c6f30e1) 
+ㅤㅤㅤㅤㅤㅤ![image](https://github.com/user-attachments/assets/1f920047-425d-44dc-b108-bc4196836740)ㅤㅤㅤㅤ![image](https://github.com/user-attachments/assets/3684b046-9914-48d0-8787-fff01c6f30e1) 
 
 * Es un concepto que proviene de las **matemáticas**, y que aplicado al mundo de la **programación** nos permite resolver problemas o tareas donde las mismas pueden ser divididas en **subtareas** cuya funcionalidad es la misma.
  
